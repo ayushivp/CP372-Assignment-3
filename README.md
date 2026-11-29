@@ -1,5 +1,3 @@
-# CP372-Assignment-3
-
 # CP372 Assignment 3 – Routing Algorithms
 
 ## Project Description
